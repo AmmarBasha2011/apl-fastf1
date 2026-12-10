@@ -3,7 +3,7 @@
  "package": "fastf1",
  "version": "1.0.0",
  "title": "مكتبة fastf1 للغة APL",
- "description": "مكتبة fastf1 للغة APL. كلمات عربية للغة APL تلف حزمة fastf1.",
+ "description": "تحليل بيانات الفورمولا 1 بأسماء عربية: النتائج والتوقيتات وتخزين الطلبات مؤقتًا.",
  "entry": "fastf1_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
